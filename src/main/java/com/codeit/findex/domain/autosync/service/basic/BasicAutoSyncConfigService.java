@@ -89,7 +89,7 @@ public class BasicAutoSyncConfigService implements AutoSyncConfigService {
     }
   }
 
-  /** 활성화된 지수들에 대해 지수 데이터(시계열)를 주기적으로 가져와 동기화 */
+ /* *//** 활성화된 지수들에 대해 지수 데이터(시계열)를 주기적으로 가져와 동기화 *//*
   @Scheduled(fixedDelayString = "${batch.sync.enabled-index-data.fixed-delay}")
   public void syncEnabledIndexData() {
 
@@ -158,7 +158,7 @@ public class BasicAutoSyncConfigService implements AutoSyncConfigService {
         errorCount++;
       }
     }
-  }
+  }*/
 
   @Override
   @Transactional

@@ -20,13 +20,15 @@ spring:
   task:
     scheduling:
       enabled: true
-
-batch:
-  sync:
-    info:
-      fixed-delay: P1D
-    enabled-index-data:
-      fixed-delay: P1D
+  batch:
+    sync:
+      info:
+        fixed-delay: P1D
+      enabled-index-data:
+        fixed-delay: P1D
+    job:
+      name: ${job.name:NONE}
+      enabled: false
 
 logging:
   level:
